@@ -1,0 +1,116 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #cfffdc;
+  color: #333;
+}
+
+/* Section Titles */
+section h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 2rem;
+  color: #222;
+}
+
+/* Pricing Section */
+.pricing {
+  padding: 50px 20px;
+  background: #2e6f40;
+}
+.price-cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.card {
+  background: #ffffe3;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  width: 250px;
+}
+.card h3 {
+  margin-bottom: 10px;
+}
+.card button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  border: none;
+  background: #007bff;
+  color: #fff;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.card button:hover {
+  background: #0056b3;
+}
+
+/* Gallery Section */
+.gallery {
+  padding: 50px 20px;
+}
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+.gallery-grid img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+/* Testimonials Section */
+.testimonials {
+  padding: 50px 20px;
+  background: #68ba7f;
+}
+.testimonial-cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.testimonial {
+  background: #fdfbd4;
+  padding: 20px;
+  border-radius: 8px;
+  width: 250px;
+  text-align: center;
+  font-style: italic;
+}
+
+/* Footer */
+footer {
+  background: #222;
+  color: #6d8196;
+  text-align: center;
+  padding: 20px;
+}
+.footer-links {
+  margin-top: 10px;
+}
+.footer-links a {
+  color: #fff;
+  margin: 0 10px;
+  text-decoration: none;
+}
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .price-cards, .testimonial-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+}
